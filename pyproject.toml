@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "severe-hypoglycaemia-cgm"
+version = "1.0.0"
+description = "Generate pooled CGM and severe hypoglycaemia analyses and figures"
+readme = "README.md"
+requires-python = ">=3.10,<3.12"
+license = {text = "BSD-3-Clause"}
+dependencies = [
+  "numpy==1.26.4",
+  "pandas==2.3.3",
+  "scipy==1.14.0",
+  "statsmodels==0.14.6",
+  "scikit-learn==1.6.1",
+  "matplotlib==3.10.0",
+  "PyYAML==6.0.3",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
